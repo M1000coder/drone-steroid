@@ -1,0 +1,190 @@
+[
+  {
+    "name": "Flight time real",
+    "unit": "minutes",
+    "fields": [
+      {
+        "label": "Rated (min)",
+        "default": 34.0
+      },
+      {
+        "label": "Wind reserve (%) ",
+        "default": 25.0
+      }
+    ],
+    "expr": "a*(1-b/100)"
+  },
+  {
+    "name": "Battery swaps",
+    "unit": "batteries",
+    "fields": [
+      {
+        "label": "Shoot (min)",
+        "default": 75.0
+      },
+      {
+        "label": "Per battery (min)",
+        "default": 24.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Storage needed",
+    "unit": "GB",
+    "fields": [
+      {
+        "label": "Bitrate (Mbps)",
+        "default": 100.0
+      },
+      {
+        "label": "Minutes",
+        "default": 30.0
+      }
+    ],
+    "expr": "a*b*60/8/1000"
+  },
+  {
+    "name": "Distance per battery",
+    "unit": "km",
+    "fields": [
+      {
+        "label": "Speed (km/h)",
+        "default": 36.0
+      },
+      {
+        "label": "Minutes",
+        "default": 24.0
+      }
+    ],
+    "expr": "a*b/60"
+  },
+  {
+    "name": "Ground sample distance",
+    "unit": "cm/pixel",
+    "fields": [
+      {
+        "label": "Altitude (m)",
+        "default": 60.0
+      },
+      {
+        "label": "Sensor factor",
+        "default": 0.025
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Photo overlap count",
+    "unit": "photos",
+    "fields": [
+      {
+        "label": "Area (ha)",
+        "default": 4.0
+      },
+      {
+        "label": "Photos/ha",
+        "default": 90.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "ND filter stops",
+    "unit": "stops",
+    "fields": [
+      {
+        "label": "Shutter now denominator",
+        "default": 800.0
+      },
+      {
+        "label": "Target denominator",
+        "default": 50.0
+      }
+    ],
+    "expr": "log2(a/b)"
+  },
+  {
+    "name": "Propeller tip speed",
+    "unit": "m/s",
+    "fields": [
+      {
+        "label": "Diameter (m)",
+        "default": 0.24
+      },
+      {
+        "label": "RPM",
+        "default": 5200.0
+      }
+    ],
+    "expr": "pi*a*b/60"
+  },
+  {
+    "name": "Wind margin",
+    "unit": "km/h",
+    "fields": [
+      {
+        "label": "Drone limit (km/h)",
+        "default": 38.0
+      },
+      {
+        "label": "Wind (km/h)",
+        "default": 22.0
+      }
+    ],
+    "expr": "a-b"
+  },
+  {
+    "name": "Charge time total",
+    "unit": "minutes",
+    "fields": [
+      {
+        "label": "Batteries",
+        "default": 4.0
+      },
+      {
+        "label": "Minutes each",
+        "default": 55.0
+      },
+      {
+        "label": "Chargers",
+        "default": 2.0
+      }
+    ],
+    "expr": "a*b/c"
+  },
+  {
+    "name": "Job price guide",
+    "unit": "\u20ac",
+    "fields": [
+      {
+        "label": "Hours",
+        "default": 3.0
+      },
+      {
+        "label": "Rate (\u20ac/h)",
+        "default": 85.0
+      },
+      {
+        "label": "Travel (\u20ac)",
+        "default": 40.0
+      }
+    ],
+    "expr": "a*b+c"
+  },
+  {
+    "name": "Insurance per flight",
+    "unit": "\u20ac/flight",
+    "fields": [
+      {
+        "label": "Year (\u20ac)",
+        "default": 180.0
+      },
+      {
+        "label": "Flights/year",
+        "default": 60.0
+      }
+    ],
+    "expr": "a/b"
+  }
+]
